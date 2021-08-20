@@ -1,3 +1,5 @@
 # Disaccord
 ### Disaccord is a Discord bot template for new JavaScript developers. The goal of Disaccord is to provide the most dynamic and easiest way to build a Discord bot.
 ### To use this template all you need to do is click the Use template button and then clone the code! You can get help with your bot, provide feedback and test your bot in our [discord server](https://discord.gg/BHtNSq5bq2)!
+### Disaccord comes with examples and templates. Most of the required code is already there and all you need to do is fill in one file to run the bot on the default settings with the default code!
+### Are you new to JavaScript and you want to add specific commands or functions but you do not know how? In the support server you can ask if someone already has what you want your bot to be able to do! Since it is the same template you can easily add the code in to your own bot!
